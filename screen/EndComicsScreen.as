@@ -1,0 +1,50 @@
+package screen
+{
+   import com.bglabs.engine.sound.SoundManager;
+   import com.pblabs.engine.PBE;
+   import com.pblabs.screens.BaseScreen;
+   import flash.events.MouseEvent;
+   import lib.img.EndComics;
+   import upg_ach_game.screens.Screens;
+   
+   public class EndComicsScreen extends BaseScreen
+   {
+      
+      private var _window:EndComics;
+      
+      public function EndComicsScreen()
+      {
+         super();
+         this._window = new EndComics();
+         addChild(this._window);
+         this._window.nextBtn.addEventListener(MouseEvent.CLICK,this.onClickNext);
+         this._window.skipBtn.addEventListener(MouseEvent.CLICK,this.onClickSkip);
+      }
+      
+      override public function onShow() : void
+      {
+         super.onShow();
+         this._window.gotoAndPlay(1);
+      }
+      
+      private function onClickSkip(param1:MouseEvent = null) : void
+      {
+         this._window.stop();
+         SoundManager.instance.clear();
+         PBE.screenManager.goto(Screens.UPGRADES);
+      }
+      
+      private function onClickNext(param1:MouseEvent) : void
+      {
+         if(this._window.currentFrame == this._window.totalFrames)
+         {
+            this.onClickSkip();
+         }
+         else
+         {
+            this._window.play();
+         }
+      }
+   }
+}
+

@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<data0>
+<up_money 	name="Altitude bonus" stat="money" 
+			cost = "0.10.25.50.100.250.600.1500.3000.4500.7000"
+			descr = "Increases reward for the altitude">
+			<u cost = "0" data0 = "1" />
+			<u cost = "5" data0 = "1.15" />
+			<u cost = "10" data0 = "1.3" />
+			<u cost = "50" data0 = "1.45" />
+			<u cost = "100" data0 = "1.6" />
+			<u cost = "250" data0 = "1.75" />
+			<u cost = "500" data0 = "1.9" />
+			<u cost = "1000" data0 = "2.05" />
+			<u cost = "2000" data0 = "2.2" />
+			<u cost = "4000" data0 = "2.35" />
+			<u cost = "7000" data0 = "2.5" />
+</up_money>
+<up_money_2 	name="More sweets" stat="money_2" descr = "Incrase the chance of lolipops"
+				cost="0.50.75.120.200.300.450.700.1000.1500.2000"
+				hidden="unl_upMoney2">
+			<u cost = "0" data0 = "0" />
+			<u cost = "25" data0 = "0.02" />
+			<u cost = "100" data0 = "0.04" />
+			<u cost = "200" data0 = "0.06" />
+			<u cost = "320" data0 = "0.08" />
+			<u cost = "500" data0 = "0.1" />
+			<u cost = "750" data0 = "0.12" />
+			<u cost = "1000" data0 = "0.14" />
+			<u cost = "1500" data0 = "0.16" />
+			<u cost = "2000" data0 = "0.18" />
+			<u cost = "2500" data0 = "0.2" />
+</up_money_2>
+<up_money_3 	name="More sweets" stat="money_3" descr = "Incrase the chance of canes"
+				cost="0.100.180.300.450.700.1000.1500.2200.3000.4000"
+				hidden="unl_upMoney3">
+			<u cost = "0" data0 = "0" />
+			<u cost = "50" data0 = "0.02" />
+			<u cost = "150" data0 = "0.04" />
+			<u cost = "400" data0 = "0.06" />
+			<u cost = "1000" data0 = "0.08" />
+			<u cost = "2000" data0 = "0.1" />
+			<u cost = "3000" data0 = "0.12" />
+			<u cost = "4500" data0 = "0.14" />
+			<u cost = "6000" data0 = "0.16" />
+			<u cost = "8000" data0 = "0.18" />
+			<u cost = "9500" data0 = "0.2" />
+</up_money_3>
+<up_money_4 	name="More sweets" stat="money_4" descr = "Incrase the chance of chocolate"
+				cost = "0.200.300.450.700.1000.1500.2200.3000.4000.5200"
+				hidden="unl_upMoney4">
+			<u cost = "0" data0 = "0" />
+			<u cost = "100" data0 = "0.02" />
+			<u cost = "250" data0 = "0.04" />
+			<u cost = "500" data0 = "0.06" />
+			<u cost = "800" data0 = "0.08" />
+			<u cost = "1200" data0 = "0.1" />
+			<u cost = "2000" data0 = "0.12" />
+			<u cost = "3000" data0 = "0.14" />
+			<u cost = "3500" data0 = "0.16" />
+			<u cost = "6000" data0 = "0.18" />
+			<u cost = "6000" data0 = "0.2" />
+</up_money_4>
+<up_money_5 	name="More sweets" stat="money_5" descr = "Incrase the chance of stockings with candies"
+				cost="0.300.450.700.1000.1500.2200.3000.4000.5200.7000"
+				hidden="unl_upMoney5">
+			<u cost = "0" data0 = "0" />
+			<u cost = "250" data0 = "0.02" />
+			<u cost = "400" data0 = "0.04" />
+			<u cost = "600" data0 = "0.06" />
+			<u cost = "1000" data0 = "0.08" />
+			<u cost = "1500" data0 = "0.1" />
+			<u cost = "2500" data0 = "0.12" />
+			<u cost = "5000" data0 = "0.14" />
+			<u cost = "4000" data0 = "0.16" />
+			<u cost = "5000" data0 = "0.18" />
+			<u cost = "6000" data0 = "0.2" />
+</up_money_5>
+<up_gates_ch 	name="Accelerators" stat="gates_ch" descr = "More accelerators"
+				cost="0.100.200.300.600.1200.1800.3200.4500.5500.7500"
+				hidden="unl_upAcc">
+			<u cost = "0" data0 = "0" />
+			<u cost = "50" data0 = "5" />
+			<u cost = "120" data0 = "10" />
+			<u cost = "250" data0 = "15" />
+			<u cost = "700" data0 = "20" />
+			<u cost = "1200" data0 = "25" />
+			<u cost = "2000" data0 = "30" />
+			<u cost = "3000" data0 = "35" />
+			<u cost = "4000" data0 = "40" />
+			<u cost = "5000" data0 = "45" />
+			<u cost = "6000" data0 = "50" />
+</up_gates_ch>
+<up_obst_ch 	name="Less traffic" stat="gates_ch" descr = "Less elves in the sky"
+				cost="0.100.200.300.600.1200.1800.3200.4500.5500.7500"
+				hidden="unl_upTraffic">
+			<u cost = "0" data0 = "0" />
+			<u cost = "50" data0 = "5" />
+			<u cost = "120" data0 = "10" />
+			<u cost = "250" data0 = "15" />
+			<u cost = "700" data0 = "20" />
+			<u cost = "1200" data0 = "25" />
+			<u cost = "2000" data0 = "30" />
+			<u cost = "3000" data0 = "35" />
+			<u cost = "4000" data0 = "40" />
+			<u cost = "5000" data0 = "45" />
+			<u cost = "6000" data0 = "50" />
+</up_obst_ch>
+<up_fuel name="Fuel upgrade" stat="fuel_cost" 
+		cost = "0.10.25.50.100.250.600.1500.3000.4500.7000"
+		descr="Reduces fuel consumption" >
+			<u cost = "0" data0 = "0" />
+			<u cost = "10" data0 = "8" />
+			<u cost = "50" data0 = "16" />
+			<u cost = "100" data0 = "24" />
+			<u cost = "300" data0 = "32" />
+			<u cost = "600" data0 = "40" />
+			<u cost = "1000" data0 = "48" />
+			<u cost = "3500" data0 = "56" />
+			<u cost = "5000" data0 = "64" />
+			<u cost = "7000" data0 = "72" />
+			<u cost = "9000" data0 = "80" />
+</up_fuel>
+<up_air_res name="Streamlining upgrade" stat="air_resist" 
+		cost = "0.10.25.50.100.250.600.1500.3000.4500.7000"
+		descr="Reduces the air resistance">
+			<r cost = "0" data0 = "0"/>
+			<r cost = "10" data0 = "10" />
+			<r cost = "50" data0 = "15" />
+			<r cost = "100" data0 = "20" />
+			<r cost = "300" data0 = "24" />
+			<r cost = "600" data0 = "28" />
+			<r cost = "1500" data0 = "32" />
+			<r cost = "2500" data0 = "36" />
+			<r cost = "5000" data0 = "40" />
+			<r cost = "7000" data0 = "44" />
+			<r cost = "9000" data0 = "48" />
+</up_air_res>
+<up_armor name="Armor upgrade" descr="Reduces damage" 
+	cost="0.50.75.120.200.500.1000.2000.4000.5000.7000"
+	stat="armor"	hidden="unl_upArmor">
+			<u cost = "0" data0 = "1" />
+			<u cost = "10" data0 = "2" />
+			<u cost = "30" data0 = "3" />
+			<u cost = "100" data0 = "4" />
+			<u cost = "400" data0 = "5" />
+			<u cost = "1000" data0 = "6" />
+			<u cost = "2000" data0 = "7" />
+			<u cost = "3000" data0 = "8" />
+			<u cost = "4000" data0 = "9" />
+			<u cost = "5000" data0 = "10" />
+			<u cost = "6000" data0 = "12" />
+</up_armor>
+<up_light_res name="Lightning protection" descr="Protection from lightning" 
+	cost = "0.10.25.50.100.250.600.1500.3000.4500.7000"
+	stat="shock_resist" hidden="unl_upShock">
+			<e cost = "0" data0 = "0" />
+			<e cost = "5" data0 = "20" />
+			<e cost = "30" data0 = "40" />
+			<e cost = "100" data0 = "60" />
+			<e cost = "300" data0 = "80" />
+			<e cost = "500" data0 = "100" />
+			<e cost = "1000" data0 = "120" />
+			<e cost = "1500" data0 = "140" />
+			<e cost = "3000" data0 = "160" />
+			<e cost = "4000" data0 = "180" />
+			<e cost = "5000" data0 = "200" />
+</up_light_res>
+<up_boost  name="Boosters upgrade" descr="Increases thrust" 
+	cost="0.50.75.120.200.500.1000.2000.4000.5000.7000"
+	stat="booster_mod" hidden="unl_upBoost">
+			<fuel cost = "0" data0 = "1" />
+			<fuel cost = "10" data0 = "1.05" />
+			<fuel cost = "60" data0 = "1.10" />
+			<fuel cost = "150" data0 = "1.15" />
+			<fuel cost = "400" data0 = "1.20" />
+			<fuel cost = "700" data0 = "1.25" />
+			<fuel cost = "1200" data0 = "1.3" />
+			<fuel cost = "2000" data0 = "1.35" />
+			<fuel cost = "5000" data0 = "1.4" />
+			<fuel cost = "8000" data0 = "1.45" />
+			<fuel cost = "9500" data0 = "1.5" />
+</up_boost>
+<up_weight  name="Descrease weight" stat="weight_mod" 
+		cost = "0.10.25.50.100.250.600.1500.3000.4500.7000"
+		descr="Reduces weight">
+			<u cost = "0" data0 = "1" />
+			<u cost = "30" data0 = "0.98" />
+			<u cost = "100" data0 = "0.96" />
+			<u cost = "300" data0 = "0.94" />
+			<u cost = "800" data0 = "0.92" />
+			<u cost = "1500" data0 = "0.9" />
+			<u cost = "2500" data0 = "0.88" />
+			<u cost = "3500" data0 = "0.86" />
+			<u cost = "5000" data0 = "0.84" />
+			<u cost = "7000" data0 = "0.82" />
+			<u cost = "9000" data0 = "0.8" />
+</up_weight>
+<up_slots  name="Increase slots" descr="Increase slots" 
+	cost="0.300.600.1000.1500.2250.3500.4500.5500.7000.9000"
+	stat="max_slots" hidden="unl_upSlots">
+			<u cost = "0" data0 = "0" />
+			<u cost = "200" data0 = "1" />
+			<u cost = "1000" data0 = "2" />
+			<u cost = "2000" data0 = "3" />
+			<u cost = "3500" data0 = "4" />
+			<u cost = "5000" data0 = "5" />
+			<u cost = "6000" data0 = "6" />
+			<u cost = "7000" data0 = "7" />
+			<u cost = "8000" data0 = "8" />
+			<u cost = "9000" data0 = "9" />
+			<u cost = "9500" data0 = "10" />
+</up_slots>
+<up_gather  name="Gather upgrade" descr="Increase sweets gather radius and power" 
+	cost = "0.200.350.500.1000.1500.2000.3500.5000.6000.8000"
+	stat="gather" hidden="unl_upGather">
+			<u cost = "0" data0 = "10" />
+			<u cost = "100" data0 = "20" />
+			<u cost = "300" data0 = "30" />
+			<u cost = "600" data0 = "40" />
+			<u cost = "1200" data0 = "50" />
+			<u cost = "2000" data0 = "60" />
+			<u cost = "3000" data0 = "70" />
+			<u cost = "4000" data0 = "80" />
+			<u cost = "6000" data0 = "90" />
+			<u cost = "8000" data0 = "100" />
+			<u cost = "9500" data0 = "120" />
+</up_gather>
+<up_wind  name="Wind" descr="Descreases wind power" 
+	cost="0.50.75.120.200.500.1000.2000.4000.5000.7000"
+	stat="wind_res" hidden="unl_upWind">
+			<u cost = "0" data0 = "0" />
+			<u cost = "5" data0 = "10" />
+			<u cost = "40" data0 = "20" />
+			<u cost = "120" data0 = "30" />
+			<u cost = "250" data0 = "40" />
+			<u cost = "500" data0 = "50" />
+			<u cost = "1000" data0 = "60" />
+			<u cost = "2000" data0 = "70" />
+			<u cost = "3000" data0 = "80" />
+			<u cost = "4000" data0 = "90" />
+			<u cost = "5000" data0 = "100" />
+</up_wind>
+<up_fuelBonus name="Fuel bonus" descr="More fuel in the sky" 
+	cost="0.100.200.300.600.1200.1800.3200.4500.5500.7500"
+	stat="fuel_ch"	hidden="unl_upFBon">
+			<u cost = "0" data0 = "0" />
+			<u cost = "40" data0 = "10" />
+			<u cost = "200" data0 = "20" />
+			<u cost = "1500" data0 = "30" />
+			<u cost = "2500" data0 = "40" />
+			<u cost = "3500" data0 = "50" />
+			<u cost = "5000" data0 = "60" />
+			<u cost = "6000" data0 = "70" />
+			<u cost = "7000" data0 = "80" />
+			<u cost = "8000" data0 = "90" />
+			<u cost = "9000" data0 = "100" />
+</up_fuelBonus>
+<up_bfuelBonus name="Boosters bonus" descr="More boosters fuel in the sky" 
+	cost="0.100.200.300.600.1200.1800.3200.4500.5500.7500"
+	stat="bfuel_ch" hidden="unl_upBFBon">
+			<u cost = "0" data0 = "0" />
+			<u cost = "40" data0 = "10" />
+			<u cost = "200" data0 = "20" />
+			<u cost = "1500" data0 = "30" />
+			<u cost = "2500" data0 = "40" />
+			<u cost = "3500" data0 = "50" />
+			<u cost = "5000" data0 = "60" />
+			<u cost = "6000" data0 = "70" />
+			<u cost = "7000" data0 = "80" />
+			<u cost = "8000" data0 = "90" />
+			<u cost = "9000" data0 = "100" />
+</up_bfuelBonus>
+</data0>

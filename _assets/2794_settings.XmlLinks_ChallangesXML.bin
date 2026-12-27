@@ -1,0 +1,604 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<data>
+	
+		
+		
+	
+	<chl_race1
+		img = "RaceChIco"
+		type="race"
+		name="Race I"
+		desc = "Your task - to pass the stress test of the new equipment."
+		bDesc = "Main engine power + 1"
+		reward = "300"
+		stat = "power"
+		bonus = "1"
+		
+		checkStat = "st_maxH"
+		checkValue = "35000"
+		buyout = "300"		
+		
+		checkpNum =	"4"
+		time = "30"
+		bTime = "5"
+		dist = "1500"
+		height = "1000"
+		angle = "0"
+		maxAngle = "60"
+	/>
+	<chl_race2
+		img = "RaceChIco"
+		type="race"
+		name="Race II"
+		req = "chl_race1"
+		desc = "Your task - to pass the stress test of the new equipment."
+		bDesc = "Main engine power + 1"
+		reward = "600"
+		stat = "power"
+		bonus = "1"
+		
+		checkStat = "st_maxH"
+		checkValue = "100000"
+		
+		checkpNum =	"6"
+		time = "60"
+		bTime = "5"
+		dist = "2800"
+		height = "3500"
+		angle = "0"
+		maxAngle = "60"
+	/>
+	<chl_race3
+		img = "RaceChIco"
+		type="race"
+		name="Race III"
+		req = "chl_race2"
+		desc = "Your task - to pass the stress test of the new equipment."
+		bDesc = "Main engine power + 1"
+		reward = "1200"
+		stat = "power"
+		bonus = "1"
+		buyout = "2500"	
+		
+		checkStat = "st_maxH"
+		checkValue = "165000"
+		
+		checkpNum =	"6"
+		time = "70"
+		bTime = "7"
+		dist = "4000"
+		height = "6000"
+		angle = "30"
+		maxAngle = "80"
+	/>
+	<chl_race4
+		img = "RaceChIco"
+		type="race"
+		name="Race IV"
+		req = "chl_race3"
+		desc = "Your task - to pass the stress test of the new equipment."
+		bDesc = "Main engine power + 1"
+		reward = "2000"
+		stat = "power"
+		bonus = "1"
+		buyout = "5000"	
+		
+		checkStat = "st_maxH"
+		checkValue = "265000"
+		
+		checkpNum =	"7"
+		time = "120"
+		bTime = "3"
+		dist = "3000"
+		height = "20000"
+		angle = "-10"
+		maxAngle = "40"
+	/>
+	<chl_cosmRace1
+		img = "CosmoRaceChIco"
+		type="cosmrace"
+		name="CosmoRace I"
+		desc = "Your task - to pass the stress test in Space."
+		bDesc = "Main engine power + 1"
+		reward = "5000"
+		stat = "power"
+		bonus = "1"
+		
+		checkStat = "st_maxH"
+		checkValue = "525000"
+			
+		checkpNum =	"6"
+		time = "50"
+		bTime = "25"
+		dist = "5000"
+		height = "70000"
+		angle = "0"
+		maxAngle = "45"
+	/>
+	<chl_cosmRace2
+		img = "CosmoRaceChIco"
+		type="cosmrace"
+		name="CosmoRace II"
+		desc = "Your task - to pass the stress test in Space."
+		bDesc = "Main engine power + 1"
+		reward = "8000"
+		stat = "power"
+		bonus = "1"
+		
+		checkStat = "st_maxH"
+		checkValue = "800000"
+		
+		checkpNum =	"5"
+		time = "90"
+		bTime = "60"
+		dist = "12000"
+		height = "70000"
+		angle = "60"
+		maxAngle = "80"
+	/>
+	<chl_info1
+		img = "InfoChIco"
+		type="info"
+		name="Gather info I"
+		desc = "Unknown weather balloon entered our airspace. Must be investigated."
+		bDesc = "Fuel + 30"
+		reward = "300"
+		stat = "fuel"
+		bonus = "30"
+		
+		checkStat = "st_maxTime"
+		checkValue = "45"
+				
+		checkpNum =	"3"
+		dist = "1000"
+		distMod = "500"
+		height = "3500"
+		angle = "-20"
+		maxAngle = "20"
+		objType = "obs.ZondImg"
+	/>
+	<chl_info2
+		img = "InfoChIco"
+		type="info"
+		name="Gather info II"
+		desc = "Unregistered helicopters entered into our airspace. Must be investigated."
+		bDesc = "Fuel + 30"
+		reward = "600"
+		stat = "fuel"
+		bonus = "30"
+		
+		checkStat = "st_maxTime"
+		checkValue = "90"
+		
+		checkpNum =	"3"
+		dist = "3000"
+		distMod = "1000"
+		height = "10000"
+		angle = "0"
+		maxAngle = "30"
+		objType = "obs.HelicImg"
+	/>
+	<chl_info3
+		img = "InfoChIco"
+		type="info"
+		name="Gather info III"
+		desc = "The planes entered our airspace is not responding. Must be investigated."
+		bDesc = "Fuel + 50"
+		reward = "1200"
+		stat = "fuel"
+		bonus = "50"
+		buyout = "2500"
+		
+		checkStat = "st_maxTime"
+		checkValue = "150"
+		
+		checkpNum =	"7"
+		dist = "1200"
+		distMod = "500"
+		height = "15000"
+		angle = "-20"
+		maxAngle = "60"
+		objType = "obs.PlaneImg"
+	/>
+	<chl_info4
+		img = "InfoChIco"
+		type="info"
+		name="Gather info IV"
+		desc = "An unidentified flying object entered into our airspace. Need to be investigated."
+		bDesc = "Fuel + 30"
+		reward = "3000"
+		stat = "fuel"
+		bonus = "30"
+		
+		checkStat = "st_maxTime"
+		checkValue = "210"
+		
+		checkpNum =	"4"
+		dist = "4000"
+		distMod = "800"
+		height = "40000"
+		angle = "30"
+		maxAngle = "60"
+		objType = "obs.NLOInfoImg"
+	/>
+	<chl_cosmInfo1
+		img = "CosmoInfoChIco"
+		type="Cinfo"
+		name="Gather info V"
+		desc = "Serious problems were found on our satellite. Repairs needed."
+		bDesc = "Head fuel + 30"
+		reward = "5000"
+		stat = "h_fuel"
+		bonus = "30"
+		buyout = "10000"
+		
+		checkStat = "st_intoSp"
+		checkValue = "3"
+				
+		checkpNum =	"3"
+		dist = "5000"
+		distMod = "500"
+		height = "75000"
+		angle = "10"
+		maxAngle = "30"
+		objType = "obs.Sputnik1Img"
+	/>
+	<chl_cargo1
+		img = "CargoChIco"
+		type="cargo"
+		name="Cargo I"
+		desc = "Check out the possibility of cargo delivery to a certain altitude."
+		bDesc = "Improved fuel"
+		reward = "300"
+		stat = "fuel_cost"
+		bonus = "5"
+		
+		checkStat = "st_maxH"
+		checkValue = "65000"
+		
+		fuel_c = "75"
+		weight = "6000"
+		slots = "1"
+		altitude = "6000"
+	/>
+	<chl_cargo2
+		img = "CargoChIco"
+		type="cargo"
+		name="Cargo II"
+		desc = "Check out the possibility of cargo delivery to a certain altitude."
+		bDesc = "Improved fuel"
+		reward = "600"
+		stat = "fuel_cost"
+		bonus = "5"
+		
+		checkStat = "st_maxH"
+		checkValue = "180000"
+		
+		fuel_c = "50"
+		weight = "11000"
+		slots = "1"
+		altitude = "10000"
+	/>
+	<chl_cargo3
+		img = "CargoChIco"
+		type="cargo"
+		name="Cargo III"
+		desc = "Check out the possibility of cargo delivery to a certain altitude."
+		bDesc = "Improved fuel"
+		reward = "1500"
+		stat = "fuel_cost"
+		bonus = "5"
+		
+		checkStat = "st_maxH"
+		checkValue = "230000"
+		
+		fuel_c = "50"
+		weight = "7000"
+		slots = "1"
+		altitude = "25000"
+	/>
+	<chl_cargo4
+		img = "CargoChIco"
+		type="cargo"
+		name="Cargo IV"
+		desc = "Check out the possibility of cargo delivery to a certain altitude."
+		bDesc = "Improved fuel"
+		reward = "4000"
+		stat = "fuel_cost"
+		bonus = "5"
+		buyout = "8000"
+		
+		checkStat = "st_maxH"
+		checkValue = "285000"
+		
+		fuel_c = "40"
+		weight = "16000"
+		slots = "1"
+		altitude = "10000"
+	/>
+	<chl_spaceCargo1
+		img = "CosmoCargoChIco"
+		type="cargo"
+		name="Space Cargo"
+		desc = "Check out the possibility of delivery cargo into Space."
+		bDesc = "Improved fuel"
+		reward = "10000"
+		stat = "fuel_cost"
+		bonus = "5"
+		buyout = "20000"
+		
+		checkStat = "st_maxH"
+		checkValue = "650000"
+		
+		fuel_c = "60"
+		weight = "10000"
+		slots = "1"
+		altitude = "60000"
+	/>
+	<chl_return1
+		img = "ReturnChIco"
+		type="return"
+		name="Return I"
+		desc = "Necessary to pass the stress test equipment at a certain height. Note: Equipment must be returned."
+		bDesc = "Head engine power + 1"
+		reward = "300"
+		stat = "h_power"
+		bonus = "1"
+		
+		checkStat = "st_maxH"
+		checkValue = "40000"
+		
+		altitude = "5000"
+	/>
+	<chl_return2
+		img = "ReturnChIco"
+		type="return"
+		name="Return II"
+		desc = "Necessary to pass the stress test equipment at a certain height. Note: Equipment must be returned."
+		bDesc = "Head engine power + 1"
+		reward = "600"
+		stat = "h_power"
+		bonus = "1"
+		
+		checkStat = "st_maxH"
+		checkValue = "140000"
+		
+		altitude = "16000"
+	/>
+	<chl_return3
+		img = "ReturnChIco"
+		type="return"
+		name="Return III"
+		desc = "Necessary to pass the stress test equipment at a certain height. Note: Equipment must be returned."
+		bDesc = "Head engine power + 1"
+		reward = "1500"
+		stat = "h_power"
+		bonus = "1"
+		
+		checkStat = "st_maxH"
+		checkValue = "210000"
+		
+		altitude = "24000"
+	/>
+	<chl_return4
+		img = "ReturnChIco"
+		type="return"
+		name="Return IV"
+		desc = "Necessary to pass the stress test equipment at a certain height. Note: Equipment must be returned."
+		bDesc = "Head engine power + 2"
+		reward = "4000"
+		stat = "h_power"
+		bonus = "2"
+		buyout = "8000"
+		
+		checkStat = "st_intoSp"
+		checkValue = "1"
+		
+		altitude = "40000"
+	/>
+	<chl_blackHole
+		img = "BlackHChIco"
+		type="blackHole"
+		name="Black Hole"
+		desc = "We need to analyse the black holes. Fly through the black hole and return back to the Earth's atmosphere "
+		bDesc = "Head engine power + 3"
+		reward = "9000"
+		stat = "h_power"
+		bonus = "1"
+		buyout = "18000"
+		
+		checkStat = "st_blackHole"
+		checkValue = "1"
+		
+		altitude = "2000"
+	/>
+	<chl_missile1
+		img = "MissileChIco"
+		type="missile"
+		name="Destroy I"
+		desc = "Spy helicopter flew into our airspace. Destroy on detection."
+		bDesc = "Fuel + 30"
+		reward = "300"
+		stat = "fuel"
+		bonus = "30"
+		
+		checkStat = "st_aceH"
+		checkValue = "70000"
+		
+		dist = "5000"
+		distMod = "500"
+		height = "14000"
+		angle = "-5"
+		maxAngle = "5"
+		objType = "obs.HelicImg"
+	/>
+	<chl_missile2
+		img = "MissileChIco"
+		type="missile"
+		name="Destroy II"
+		desc = "The plane is not responding, flying at high speed in our direction. Must be destroyed."
+		bDesc = "Armor +1"
+		reward = "1000"
+		stat = "armor"
+		bonus = "1"
+		
+		checkStat = "st_aceH"
+		checkValue = "160000"
+		
+		dist = "3000"
+		distMod = "500"
+		height = "32000"
+		angle = "-10"
+		maxAngle = "10"
+		objType = "obs.PlaneImg"
+	/>
+	<chl_missile3
+		img = "MissileChIco"
+		type="missile"
+		name="Destroy III"
+		desc = "In the area discovered the hostile UFOs. Need to be destroyed."
+		bDesc = "Hull durability + 100"
+		reward = "2000"
+		stat = "hp"
+		bonus = "100"
+		
+		checkStat = "st_aceH"
+		checkValue = "250000"
+		
+		dist = "30000"
+		distMod = "500"
+		height = "30000"
+		angle = "-20"
+		maxAngle = "20"
+		objType = "obs.NLO2Img"
+	/>
+	<chl_missile4
+		img = "MissileChIco"
+		type="missile"
+		name="Destroy IV"
+		desc = "The spy satellite is found in our area. Need to be eliminated."
+		bDesc = "Armor +1"
+		reward = "5000"
+		stat = "armor"
+		bonus = "1"
+		
+		checkStat = "st_aceH"
+		checkValue = "290000"
+		
+		dist = "3000"
+		distMod = "500"
+		height = "50000"
+		angle = "0"
+		maxAngle = "10"
+		objType = "obs.Sputnik1Img"
+	/>
+	<chl_cosmMissile1
+		img = "CosmoMissileChIco"
+		type="Cmissile"
+		name="Destroy V"
+		desc = "Hostile UFO discovered in Space. Need to be eliminated."
+		bDesc = "Head fuel + 30"
+		reward = "8000"
+		stat = "h_fuel"
+		bonus = "30"
+		
+		checkStat = "st_aceH"
+		checkValue = "400000"
+		
+		dist = "13000"
+		distMod = "500"
+		height = "65000"
+		angle = "30"
+		maxAngle = "50"
+		objType = "obs.NLO2Img"
+	/>
+	<chl_speedrace1
+		img = "SpeedRaceChIco"
+		type="speedrace"
+		name="Speed race I"
+		desc = "Great race began! Show the best results, flying faster than anyone!"
+		bDesc = "Main engine power + 1"
+		reward = "300"
+		stat = "power"
+		bonus = "1"
+		
+		checkStat = "st_maxSp"
+		checkValue = "250"
+		
+		checkpNum =	"5"
+		time = "30"
+		bTime = "3"
+		dist = "4000"
+		height = "500"
+		spawnDist = "50"
+		spawnDelta = "50"
+		
+	/>
+	<chl_speedrace2
+		img = "SpeedRaceChIco"
+		type="speedrace"
+		name="Speed race II"
+		desc = "Great race began! Show the best results, flying faster than anyone!"
+		bDesc = "Main engine power + 1"
+		reward = "600"
+		stat = "power"
+		bonus = "1"
+		
+		checkStat = "st_maxSp"
+		checkValue = "500"
+		
+		checkpNum =	"6"
+		time = "35"
+		bTime = "6"
+		dist = "5000"
+		height = "500"
+		spawnDist = "50"
+		spawnDelta = "50"
+		
+	/>
+	<chl_speedrace3
+		img = "SpeedRaceChIco"
+		type="speedrace"
+		name="Speed race III"
+		desc = "Great race began! Show the best results, flying faster than anyone!"
+		bDesc = "Main engine power + 1"
+		reward = "1200"
+		stat = "power"
+		bonus = "1"
+		buyout = "2500"
+		
+		checkStat = "st_maxSp"
+		checkValue = "900"
+		
+		checkpNum =	"8"
+		time = "30"
+		bTime = "5"
+		dist = "7000"
+		height = "500"
+		spawnDist = "30"
+		spawnDelta = "30"
+		
+	/>
+	<chl_speedrace4
+		img = "SpeedRaceChIco"
+		type="speedrace"
+		name="Speed race IV"
+		desc = "Great race began! Show the best results, flying faster than anyone!"
+		bDesc = "Main engine power + 1"
+		reward = "3000"
+		stat = "power"
+		bonus = "1"
+		
+		checkStat = "st_maxSp"
+		checkValue = "1100"
+		
+		checkpNum =	"8"
+		time = "40"
+		bTime = "5"
+		dist = "6000"
+		height = "500"
+		spawnDist = "50"
+		spawnDelta = "50"
+		
+	/>
+</data>
